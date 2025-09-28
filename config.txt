@@ -1,0 +1,11 @@
+# TillUp Print Server - Configuracion 
+ 
+Ruta de instalacion: D:\APLICACIONES_MOVILES\TillUP_PC 
+Fecha de instalacion: 23/09/2025 15:19:02.15 
+Usuario: FRANCISCO RUIZ 
+ 
+Para ejecutar: 
+1. Doble clic en "TillUp Print Server" en el escritorio 
+2. O ejecuta: EJECUTAR_SIMPLE_GUI.bat 
+ 
+Soporte: soporte@tillup.com 

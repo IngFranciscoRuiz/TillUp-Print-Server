@@ -1,0 +1,23 @@
+# Verificacion Firebase - TillUp Print Server 
+ 
+Fecha: 23/09/2025 20:45:55.78 
+Usuario: FRANCISCO RUIZ 
+ 
+ESTRUCTURA REQUERIDA: 
+users/{restaurantId}/orders/{orderId} 
+users/{restaurantId}/products/{productId} 
+users/{restaurantId}/meseros/{waiterId} 
+ 
+ID RESTAURANTE: su7aGKKRyxdj9OqEZ4XejbJSqPh1 
+ 
+VERIFICACIONES: 
+1. ¿TillUp movil esta conectado a Firebase? 
+2. ¿Las ordenes se estan enviando a Firebase? 
+3. ¿El Print Server esta escuchando Firebase? 
+4. ¿Hay errores de conexion en TillUp movil? 
+ 
+SOLUCIONES: 
+- Verificar conexion a internet en el movil 
+- Verificar que TillUp movil tenga permisos de Firebase 
+- Verificar que el ID del restaurante sea correcto 
+- Verificar que las ordenes se esten guardando en Firebase 
