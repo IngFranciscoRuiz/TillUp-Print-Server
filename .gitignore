@@ -1,0 +1,31 @@
+# Archivos de credenciales
+service-account.json
+service-account.json.json
+*.json
+!config.example.json
+
+# Archivos de build
+build/
+.gradle/
+.idea/
+
+# Archivos de logs
+logs/
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de configuración local
+local.properties
+printserver.config
+config.txt
+
+# Archivos de distribución
+*.tar
+*.zip
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
